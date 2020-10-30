@@ -1,4 +1,3 @@
-# **Translate Last Message(s)** #
 - Translates last message chain(s) in channel.
 - A chain is a collection of messages by the same author, to keep things simple.
 
