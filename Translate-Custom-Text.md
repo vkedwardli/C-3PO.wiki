@@ -1,5 +1,3 @@
-# **Translate Custom Message** # 
-
  - Translates a custom message entered by user.
 
 ### **Commands** ###
