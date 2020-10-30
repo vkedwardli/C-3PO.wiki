@@ -1,1 +1,6 @@
-Initial Home page
+- [:abc:-Custom Translate](https://github.com/vkedwardli/discord-translator/wiki/Translate-Custom-Text)
+- [:arrow_double_up:-Translate last](https://github.com/vkedwardli/discord-translator/wiki/Translate-Last-Message)
+- [:flag_white:-Translate by Reacting](https://github.com/vkedwardli/discord-translator/wiki/Translate-by-Reacting-new)
+- [:hash:-Auto Translate](https://github.com/vkedwardli/discord-translator/wiki/Translate-Channel-(Automatic))
+- [:gear:-Settings](https://github.com/vkedwardli/discord-translator/wiki/Settings)
+- [:wrench:-Misc. Commands](https://github.com/vkedwardli/discord-translator/wiki/Misc.-Commands)
